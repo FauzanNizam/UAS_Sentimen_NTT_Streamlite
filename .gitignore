@@ -13,3 +13,7 @@ venv/
 # Local IDE / Type-checker config (mengandung path lokal Windows)
 .vscode/
 pyrefly.toml
+
+# Model IndoBERT (file besar, dibagikan melalui Google Drive)
+indobert_gempa_ntt/
+indobert_gempa_ntt.zip
