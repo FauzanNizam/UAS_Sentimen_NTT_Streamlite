@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.streamlit/secrets.toml
+
+# Local IDE / Type-checker config (mengandung path lokal Windows)
+.vscode/
+pyrefly.toml
