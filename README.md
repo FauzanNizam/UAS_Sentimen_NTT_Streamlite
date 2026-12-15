@@ -2,6 +2,9 @@
 
 Aplikasi demo berbasis **Streamlit** untuk klasifikasi sentimen tweet berbahasa Indonesia mengenai peristiwa gempa NTT ke dalam tiga kelas: **Negatif**, **Netral**, dan **Positif**.
 
+## File IndoBert
+## https://drive.google.com/file/d/1O3EHfJm40nDxm5S3PVx9uqtyqpGzDajB/view?usp=sharing
+
 ## Fitur Utama
 - **Uji Prediksi Tweet Baru**: Menerima input teks (atau contoh tweet) dan menampilkan prediksi dari satu model/metode terpilih (`A - TFIDF Linear SVM`, `A - TFIDF Logistic Regression`, `A - TFIDF MultinomialNB`, `B - Word2Vec Linear SVM`, `B - Word2Vec Logistic Regression`, `C - IndoBERT`, `D - OpenRouter LLM`, atau perbandingan semua model aktif).
 - **Evaluasi & Perbandingan Model**: Menampilkan Accuracy, Macro Precision, Macro Recall, Macro F1, Confusion Matrix, dan Classification Report pada split Validation/Testing, beserta tabel referensi perbandingan Eksperimen A–D dari notebook.
